@@ -26,7 +26,7 @@ Zawiera:
 ---
 
 ## ⚙️ Uruchomienie lokalne
-1. Sklonuj repozytorium:
+1. Sklonuj repozytorium: https://github.com/ArtBoys/creative-coffe-mug
 
 # Creative Coffee Mug – Landing Page
 
@@ -56,5 +56,5 @@ It includes:
 ---
 
 ## ⚙️ Local Setup
-1. Clone the repository:
+1. Clone the repository: https://github.com/ArtBoys/creative-coffe-mug
 
