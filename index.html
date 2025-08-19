@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Creative Coffee Mug – Twój ulubiony kubek</title>
+    <meta name="description" content="Estetyczny, responsywny landing promujący produkt Creative Coffee Mug. Lekki kod HTML/CSS i jQuery, bez frameworków." />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- CSS -->
+    <link rel="preload" href="assets/css/styles.css" as="style" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+</head>
+<body>
+    <!-- ===== Header ===== -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="logo" href="#top" aria-label="Creative Coffee Mug – strona główna">
+                <!-- Proste logo SVG -->
+                <img src="assets/images/coffee-cup.png" alt="Logo Creative Coffee Mug" width="24" height="24" />
+                <span class="logo-text">Creative<span>Coffee</span>Mug</span>
+            </a>
+            <nav class="nav" aria-label="Główna nawigacja">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+                <ul id="primary-menu" class="nav-list">
+                    <li><a href="#hero">Start</a></li>
+                    <li><a href="#about">O produkcie</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section id="hero" class="hero" aria-label="Sekcja powitalna">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h1>Creative Coffee Mug</h1>
+                <p>Minimalistyczny. Ergonomiczny. Stworzony dla rytuału kawy, który kochasz.</p>
+                <a class="btn btn-primary cta-buy" href="#contact">Kup teraz</a>
+            </div>
+            <div class="hero-media">
+                <img
+                        src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1600&auto=format&fit=crop"
+                        alt="Biały, elegancki kubek z kawą na drewnianym blacie"
+                        width="1600" height="1200"
+                        loading="eager" fetchpriority="high"
+                />
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== About / Features ===== -->
+    <section id="about" class="about" aria-label="O produkcie">
+        <div class="container">
+            <div class="section-head">
+                <h2>Poznaj swój nowy ulubiony kubek</h2>
+                <p class="sub">Krótko i konkretnie – dlaczego warto.</p>
+            </div>
+            <div class="features">
+                <article class="feature">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 0-4 4v7.126A5.002 5.002 0 0 0 12 22a5 5 0 0 0 4-8.874V6a4 4 0 0 0-4-4zm0 2a2 2 0 0 1 2 2v7.535a3 3 0 1 1-4 0V6a2 2 0 0 1 2-2z"/></svg>
+                    </div>
+                    <h3>Utrzymuje temperaturę</h3>
+                    <p>Podwójne ścianki utrzymują Twoją kawę gorącą nawet do 2 godzin.</p>
+                </article>
+                <article class="feature">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M7 4h10a3 3 0 0 1 0 6H7V4zm10 2v2a1 1 0 0 0 0-2zM5 4h2v16H5z"/></svg>
+                    </div>
+                    <h3>Ergonomiczny uchwyt</h3>
+                    <p>Wygodny, profilowany kształt –&nbsp;zero poślizgu, maksimum komfortu.</p>
+                </article>
+                <article class="feature">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C7 2 3 6 3 11s4 9 9 9 9-4 9-9S17 2 12 2zm-1 14l-4-4 1.4-1.4L11 12.2l4.6-4.6L17 9l-6 7z"/></svg>
+                    </div>
+                    <h3>Bez BPA</h3>
+                    <p>Bezpieczne materiały dopuszczone do kontaktu z&nbsp;żywnością.</p>
+                </article>
+                <article class="feature">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM6 5v2h12V5H6zm0 4h12v10H6V9z"/></svg>
+                    </div>
+                    <h3>Do zmywarki</h3>
+                    <p>Łatwe czyszczenie –&nbsp;oszczędzasz czas i wodę.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== Gallery ===== -->
+    <section id="gallery" class="gallery" aria-label="Galeria produktu">
+        <div class="container">
+            <div class="section-head">
+                <h2>Galeria produktów</h2>
+                <p class="sub">Zobacz nasze propozycje z każdej strony</p>
+            </div>
+            <div class="gallery-grid">
+                <a href="assets/images/mug1-large.jpg" class="gallery-item">
+                    <img src="assets/images/mug1-large.jpg" alt="Creative Coffee Mug - widok 1" />
+                </a>
+                <a href="assets/images/mug2-large.jpg" class="gallery-item">
+                    <img src="assets/images/mug2-large.jpg" alt="Creative Coffee Mug - widok 2" />
+                </a>
+                <a href="assets/images/mug3-large.jpg" class="gallery-item">
+                    <img src="assets/images/mug3-large.jpg" alt="Creative Coffee Mug - widok 3" />
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact" aria-label="Formularz kontaktowy">
+        <div class="container">
+            <div class="section-head">
+                <h2>Skontaktuj się z nami</h2>
+                <p class="sub">Masz pytania? Napisz do nas!</p>
+            </div>
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Imię</label>
+                    <input type="text" id="name" name="name" placeholder="Twoje imię" required>
+                    <span class="error-msg">Proszę podać imię</span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adres e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Twój email" required>
+                    <span class="error-msg">Proszę podać poprawny e-mail</span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Wiadomość</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Twoja wiadomość" required></textarea>
+                    <span class="error-msg">Proszę wpisać wiadomość</span>
+                </div>
+                <button type="submit" class="btn">Wyślij</button>
+                <p class="form-success">Wiadomość wysłana! Dziękujemy.</p>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer" aria-label="Stopka">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Creative Coffee Mug. Wszelkie prawa zastrzeżone.</p>
+            <ul class="socials" aria-label="Ikony social media">
+                <li>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.75a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M13 22V12h3l1-4h-4V6a1 1 0 0 1 1-1h3V1h-3a5 5 0 0 0-5 5v2H7v4h3v10h3z"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" aria-label="Twitter X">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 3l7.5 9.3L4 21h3.4l5-6.2L17.8 21H21l-7.7-9.5L20.6 3h-3.4l-4.6 5.8L8.4 3H4z"/></svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <!-- Twój skrypt -->
+    <script src="assets/js/script.js"></script>
+
+
+</body>
+</html>
+
+
+
